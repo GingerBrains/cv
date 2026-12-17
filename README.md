@@ -26,6 +26,10 @@ A modern, responsive portfolio website showcasing skills, projects, and personal
 - Font Awesome Icons
 - Google Fonts
 
+## 🚀 Deployment
+
+The site is hosted on Cloudflare Pages at https://resume.laureldsouza.com. Every push to `main` deploys automatically. There is no build step: Pages serves the repository root as is.
+
 ## 📄 License
 
 This project is open source and available under the [MIT License](LICENSE).
